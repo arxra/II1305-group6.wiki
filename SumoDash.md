@@ -10,6 +10,7 @@ You can reach out to the team by e-mailing me, the scrum-master at perfah@kth.se
 
 For information about the development you can read up on our weekly blog. Here we will post updates on our project:
 ## Blog
--[week 1](Week-1)
--[week 2](Week-2)
--[week 3](Week-3)
+
++ [week 1](Week-1)
++ [week 2](Week-2)
++ [week 3](Week-3)
